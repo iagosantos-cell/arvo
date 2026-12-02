@@ -1,5 +1,15 @@
 [
   {
+    "title": "Chief of Staff",
+    "dept": "Business Foundation",
+    "url": "https://arvo.teamtailor.com/jobs/8822535"
+  },
+  {
+    "title": "Staff Software Engineer",
+    "dept": "Criticas Automáticas",
+    "url": "https://arvo.teamtailor.com/jobs/8816455"
+  },
+  {
     "title": "Enfermeiro Auditor - (Fortaleza/CE)",
     "dept": "Auditoria",
     "url": "https://arvo.teamtailor.com/jobs/8795194"
@@ -30,6 +40,11 @@
     "url": "https://arvo.teamtailor.com/jobs/8639202"
   },
   {
+    "title": "Sales Executive - Serviços",
+    "dept": "Revenue",
+    "url": "https://arvo.teamtailor.com/jobs/8626746"
+  },
+  {
     "title": "Médico Auditor - (São Paulo/SP)",
     "dept": "Auditoria",
     "url": "https://arvo.teamtailor.com/jobs/8579565"
@@ -58,15 +73,5 @@
     "title": "Banco de Talentos",
     "dept": "Arvo",
     "url": "https://arvo.teamtailor.com/jobs/7416961"
-  },
-  {
-    "title": "[Vaga Afirmativa Mulheres] Cientista de Dados Sênior",
-    "dept": "ArvoLab",
-    "url": "https://arvo.teamtailor.com/jobs/7332991"
-  },
-  {
-    "title": "[Vaga Afirmativa Mulheres] Software Engineer Sênior",
-    "dept": "Arvo",
-    "url": "https://arvo.teamtailor.com/jobs/7332604"
   }
 ]
